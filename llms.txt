@@ -1,0 +1,25 @@
+# Project Drive
+
+> Project Drive is an offline arcade driving game for iPhone, iPad and Mac. Race five rivals through traffic or take free ride and just drive. It has 12 cars and a story mode with 34 jobs.
+
+## What kind of game is Project Drive?
+A single-player arcade driving game with simple, low-poly graphics. You can drive from the cockpit, the hood, the bumper or from behind the car.
+
+## Which devices does it run on?
+You need iOS or iPadOS 17 or later on iPhone and iPad, and macOS 11 or later on a Mac.
+
+## Does it need an internet connection?
+No, it's fully offline. There's no online mode and the game doesn't send anything from your device.
+
+## How many cars and tracks are there?
+There are 12 cars, and each one has its own cockpit and engine sound. There are four tracks between 5 and 8 km long, plus free ride, which never ends.
+
+## Can I steer by tilting the phone?
+Yes. The game starts with two buttons and you can switch to tilt in the settings. You can also move the buttons and change their size.
+
+## Which languages does it have?
+English and Turkish. The voices are in both languages too.
+
+- [Home](https://tastanmert.github.io/projectdrivegame/)
+- [Privacy policy](https://tastanmert.github.io/projectdrivegame/privacy/)
+- [Support](https://tastanmert.github.io/projectdrivegame/support/)

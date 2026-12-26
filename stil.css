@@ -1,0 +1,57 @@
+@font-face{font-family:Inter;src:url(/projectdrivegame/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#16212a;--ink2:#22313c;--cream:#f4ead4;--coral:#f0593a;--amber:#f2b138;--soft:#b9c2c0}
+*{box-sizing:border-box}html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font:400 1.0625rem/1.6 Inter,system-ui,sans-serif}
+a{color:var(--amber);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+h1,h2{line-height:1.12;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5.2vw,3.9rem);font-weight:800}h2{font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:700}
+p{margin:.8em 0 0;max-width:62ch;text-wrap:pretty}
+.bar{display:flex;gap:1.4rem;align-items:center;padding:1rem clamp(1rem,5vw,4.5rem);font-size:.95rem}
+.bar a{color:var(--cream);text-decoration:none;padding:.65rem 0}.bar a:hover{color:var(--amber)}.bar a:first-child{font-weight:800;margin-right:auto}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch;border-block:1px solid var(--ink2)}
+.top>div{padding:clamp(1.6rem,5vw,4.5rem);align-self:center}.top p{font-size:1.15rem;color:var(--soft)}
+.film{position:relative}.film img,.film video{display:block;width:100%;height:100%;object-fit:cover}
+.film video{position:absolute;inset:0;opacity:0;transition:opacity .35s}.film.on video{opacity:1}
+.top figure{margin:0;position:relative;--a:polygon(9% 0,100% 0,100% 100%,0 100%);--b:polygon(10.2% 0,100% 0,100% 100%,1.2% 100%);--a0:polygon(109% 0,109% 0,100% 100%,100% 100%);--b0:var(--a0);clip-path:var(--a);background:var(--coral)}
+.top .film{height:100%;min-height:20rem;clip-path:var(--b)}.top .film img,.top .film video{position:absolute;inset:0;object-position:80% 50%}
+.dur{position:absolute;right:1.2rem;bottom:1.2rem;min-height:2.75rem;padding:.5rem 1.1rem;border:0;background:var(--ink);color:var(--cream);font:600 .95rem/1 Inter,system-ui,sans-serif;cursor:pointer}.dur:hover{color:var(--amber)}.dur:focus-visible{outline:3px solid var(--amber);outline-offset:-6px}
+.road{--w:clamp(9rem,17vw,14rem);position:relative;height:calc(var(--w)*.352 + 1.5rem);overflow:clip;background:linear-gradient(#0f181f,#0f181f) 0 100%/100% 1.9rem no-repeat;border-bottom:1px solid var(--ink2)}
+.road::before{content:"";position:absolute;inset:auto 0 .5rem;height:3px;background:repeating-linear-gradient(90deg,var(--soft) 0 2.4rem,transparent 2.4rem 5.4rem);opacity:.55}
+.car{position:absolute;left:0;bottom:.85rem;width:var(--w);translate:6vw 0}.car div{position:relative}
+.car i{position:absolute;width:10.31%;aspect-ratio:1;top:63.82%;border-radius:50%;background:url(/projectdrivegame/araba.png) 20.33% 90.37%/970.1% auto}.car i+i{left:76.38%;background-position-x:85.16%}.car i:first-of-type{left:18.23%}
+.end .car{translate:calc(94vw - var(--w)) 0}
+.go{display:inline-block;margin-top:1.6rem;background:var(--coral);color:var(--ink);font-weight:700;padding:.85rem 1.5rem;text-decoration:none;transform:skewX(-9deg)}
+.go span{display:inline-block;transform:skewX(9deg)}.top .soon{color:var(--amber);font-weight:600;font-size:1.05rem}
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1.2rem,4vw,4rem);align-items:center;padding:clamp(1.8rem,4vw,3.6rem) clamp(1rem,5vw,4.5rem)}
+.row:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.row:nth-child(even) .film{order:2}.row p{color:var(--soft)}.row .film{background:var(--coral)}
+.text{max-width:46rem;padding:clamp(1.4rem,4vw,3rem) clamp(1rem,5vw,4.5rem) 4rem}.text h2{margin-top:2.2rem;font-size:1.3rem}.text h1{font-size:clamp(1.9rem,4vw,2.8rem)}.text p{color:#dcd8c9}
+.faq{padding:clamp(1.8rem,4vw,3.6rem) clamp(1rem,5vw,4.5rem);border-top:1px solid var(--ink2)}.faq dl{margin:1.4rem 0 0;display:grid;gap:1.3rem 3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+.faq dt{font-weight:700}.faq dd{margin:.25rem 0 0;color:var(--soft);max-width:58ch}
+footer{padding:1.6rem clamp(1rem,5vw,4.5rem) 2.6rem;border-top:1px solid var(--ink2);color:var(--soft);font-size:.95rem}footer a{display:inline-block;margin-right:1.4rem;padding:.6rem 0}
+@media(max-width:52rem){.top,.row,.row:nth-child(even){grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .film{order:0}.top figure{order:-1;--a:polygon(0 0,100% 0,100% 94%,0 100%);--b:polygon(0 0,100% 0,100% 92.4%,0 98.4%);--a0:polygon(0 0,100% 0,100% 0,0 6%)}.top .film{min-height:0;aspect-ratio:3/2}.dur{bottom:calc(8% + .8rem);right:.8rem}}
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition{background:var(--coral)}
+::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal;animation:.6s cubic-bezier(.6,0,.2,1) both page-out}
+::view-transition-new(root){animation-name:page-in}
+@keyframes page-in{from{clip-path:polygon(0 0,0 0,-16vh 100%,-16vh 100%)}to{clip-path:polygon(0 0,calc(100% + 16vh) 0,100% 100%,0 100%)}}
+@keyframes page-out{from{clip-path:polygon(0 0,100% 0,100% 100%,-16vh 100%)}to{clip-path:polygon(calc(100% + 40vw) 0,calc(100% + 40vw) 0,calc(100% + 40vw - 16vh) 100%,calc(100% + 40vw - 16vh) 100%)}}
+.top figure{animation:open-a .8s cubic-bezier(.2,.7,.2,1) backwards}.top .film{animation:open-b .8s .09s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes open-a{from{clip-path:var(--a0)}}@keyframes open-b{from{clip-path:var(--b0)}}
+.top>div>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards}.top>div>:nth-child(2){animation-delay:.08s}.top>div>:nth-child(3){animation-delay:.16s}
+@keyframes rise{from{opacity:0;translate:0 1.6rem}}
+.go{transition:translate .2s}.go:hover{translate:.35rem 0}
+.start .car div{animation:arrive 1.3s .25s cubic-bezier(.15,.7,.2,1) backwards}.start .car i{animation:spin 1.3s .25s cubic-bezier(.15,.7,.2,1) backwards}
+@keyframes arrive{from{translate:-140% 0}}@keyframes spin{from{rotate:-3turn}}
+@supports((animation-timeline:view()) and (animation-range:entry)){
+.start .car{animation:leave linear both;animation-timeline:scroll(root);animation-range:0 85vh}@keyframes leave{to{translate:104vw 0}}
+.start .car i{animation:spin 1.3s .25s cubic-bezier(.15,.7,.2,1) backwards,roll linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 85vh}@keyframes roll{to{transform:rotate(9turn)}}
+.end{view-timeline:--end}.end .car,.end .car i{animation:home linear both;animation-timeline:--end;animation-range:entry 0% entry 260%}.end .car i{animation-name:spin-in}
+@keyframes home{from{translate:-110% 0}}@keyframes spin-in{from{rotate:-9turn}}
+.row .film,.row .film>*{animation:wipe linear both;animation-timeline:view();animation-range:entry 5% cover 30%}.row .film>*{animation-range:entry 14% cover 35%}
+@keyframes wipe{from{clip-path:polygon(0 0,0 0,-9% 100%,-9% 100%)}to{clip-path:polygon(0 0,109% 0,100% 100%,0 100%)}}
+.row:nth-child(even) .film,.row:nth-child(even) .film>*{animation-name:wipe-r}
+@keyframes wipe-r{from{clip-path:polygon(109% 0,109% 0,100% 100%,100% 100%)}to{clip-path:polygon(0 0,109% 0,100% 100%,-9% 100%)}}
+.row>div:last-child{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%}
+}}

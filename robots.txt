@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tastanmert.github.io/projectdrivegame/sitemap.xml
